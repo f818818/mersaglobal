@@ -4,23 +4,22 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#081F2F">
-<title>MERSAGLOBAL · مرسى جلوبال</title>
+<title>مرسى جلوبال | Mersa Global</title>
 <link rel="manifest" href="manifest.json">
 <link rel="icon" href="icon-192.png">
 <style>
-:root{--navy:#081F2F;--navy2:#0D2B40;--orange:#F26B1D;--bg:#F2F6F8;--card:#FFF;--text:#12232E;--muted:#6B7F8E;--line:#DFE8EE;--input:#F4F7F9;--wa:#1E7E4F;--ok:#1E8E5A;--err:#C0392B}
+:root{--navy:#081F2F;--navy2:#0D2B40;--orange:#F26B1D;--teal:#0F766E;--bg:#F2F6F8;--card:#FFF;--text:#12232E;--muted:#6B7F8E;--line:#DFE8EE;--input:#F4F7F9;--wa:#1E7E4F;--ok:#1E8E5A;--err:#C0392B}
 *{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}
-body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Tahoma,Arial,sans-serif;background:var(--bg);color:var(--text);line-height:1.55;padding-bottom:68px}
+body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Tahoma,Arial,sans-serif;background:var(--bg);color:var(--text);line-height:1.55;padding-bottom:74px}
 .app{max-width:560px;margin:0 auto;min-height:100vh}
-.hero{background:var(--navy);color:#fff;padding:14px 16px 18px;border-radius:0 0 22px 22px;box-shadow:0 6px 20px rgba(8,31,47,.22)}
-.hero-top{display:flex;align-items:flex-start;justify-content:space-between;gap:10px}
-.lang-btn{background:#102F45;border:1px solid #214A66;color:#fff;border-radius:999px;padding:6px 14px;font-size:12px;font-weight:700;cursor:pointer}
-.brand-wrap{display:flex;align-items:center;gap:10px}
-.brand-logo{width:38px;height:38px;border-radius:9px;background:var(--orange);display:flex;align-items:center;justify-content:center;font-weight:900;font-size:22px;color:#fff;box-shadow:0 2px 8px rgba(242,107,29,.45)}
-.brand-text{text-align:right}
-.brand-text h1{font-size:17px;font-weight:800;line-height:1.2}
-.brand-text span{font-size:9.5px;letter-spacing:2px;opacity:.75;display:block}
-.tagline{text-align:center;font-size:19px;font-weight:800;margin:16px 0 14px}
+header{background:var(--navy);color:#fff;padding:12px 16px;position:sticky;top:0;z-index:50;display:flex;align-items:center;justify-content:space-between;gap:10px;box-shadow:0 2px 10px rgba(8,31,47,.25)}
+.brand{display:flex;align-items:center;gap:10px}
+.brand-logo{width:36px;height:36px;border-radius:9px;background:var(--orange);display:flex;align-items:center;justify-content:center;font-weight:900;font-size:20px;color:#fff}
+.brand h1{font-size:16px;font-weight:800;line-height:1.2}
+.brand span{font-size:9px;letter-spacing:1.8px;opacity:.75;display:block}
+.lang-btn{background:rgba(255,255,255,.15);border:1px solid rgba(255,255,255,.3);color:#fff;border-radius:999px;padding:6px 13px;font-size:12px;font-weight:700;cursor:pointer;font-family:inherit}
+.hero{background:var(--navy);color:#fff;padding:12px 16px 20px;border-radius:0 0 22px 22px;box-shadow:0 6px 20px rgba(8,31,47,.22)}
+.tagline{text-align:center;font-size:18px;font-weight:800;margin:6px 0 14px}
 .port-row{display:grid;grid-template-columns:1fr 1fr;gap:10px}
 .port-box label{display:block;font-size:11px;color:#9BB5C7;margin-bottom:5px;font-weight:600}
 .port-box select{width:100%;background:#102F45;color:#fff;border:1px solid #244D69;border-radius:10px;padding:10px 12px;font-size:14px;font-weight:700;font-family:inherit;appearance:none}
@@ -29,27 +28,30 @@ body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Tahoma,Arial,sans-s
 .map-foot{display:flex;justify-content:space-between;align-items:center;padding:8px 12px;font-size:12px;color:#C7D9E5;background:var(--navy2);border-top:1px solid #173B54}
 .map-foot b{color:#fff;font-size:13px}
 .unvim{margin-top:10px;background:#3B2A08;border:1px solid #8A6516;color:#FFD98A;border-radius:10px;padding:10px 12px;font-size:12px;line-height:1.6}
-.cta{display:block;width:100%;background:var(--orange);color:#fff;border:none;border-radius:12px;padding:14px;font-size:16px;font-weight:800;font-family:inherit;margin:14px 0 8px;cursor:pointer;box-shadow:0 4px 12px rgba(242,107,29,.28)}
-.page{display:none;padding:14px 16px 24px}
+.cta{display:block;width:100%;background:var(--orange);color:#fff;border:none;border-radius:12px;padding:14px;font-size:16px;font-weight:800;font-family:inherit;margin:14px 0 6px;cursor:pointer;box-shadow:0 4px 12px rgba(242,107,29,.28)}
+.page{display:none;padding:16px 16px 24px}
 .page.active{display:block}
-.page-title{font-size:16px;font-weight:800;margin:10px 0 12px}
+.page-title{font-size:16px;font-weight:800;margin:6px 0 12px}
 .page-title.center{text-align:center}
-.card{background:var(--card);border-radius:14px;padding:14px;border:1px solid var(--line);box-shadow:0 2px 10px rgba(8,31,47,.04);margin-bottom:12px}
+.page-title .sub{display:block;font-size:12px;color:var(--muted);font-weight:600;margin-top:4px}
+.card{background:var(--card);border-radius:14px;padding:16px;border:1px solid var(--line);box-shadow:0 2px 10px rgba(8,31,47,.04);margin-bottom:12px}
 .svc-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
-.svc{background:#fff;border:1px solid var(--line);border-radius:12px;padding:12px 10px;text-align:center;box-shadow:0 1px 6px rgba(8,31,47,.04)}
+.svc{background:#fff;border:1px solid var(--line);border-radius:12px;padding:12px 10px;text-align:center}
 .svc .ico{font-size:22px;display:block;margin-bottom:6px}
 .svc b{display:block;font-size:13.5px;color:var(--text);margin-bottom:3px}
 .svc span{display:block;font-size:11.5px;color:var(--muted);line-height:1.4}
 .form-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
 .field{margin-bottom:10px}
 .field.full{grid-column:1/-1}
-.field label{display:block;font-size:12px;font-weight:700;color:#2A4152;margin-bottom:5px;text-align:center}
+.field label{display:block;font-size:12px;font-weight:700;color:#2A4152;margin-bottom:5px}
 .field select,.field input,.field textarea{width:100%;background:var(--input);border:1px solid var(--line);border-radius:10px;padding:10px 11px;font-size:14px;font-family:inherit;color:var(--text)}
-.field textarea{min-height:84px;resize:vertical}
+.field textarea{min-height:74px;resize:vertical}
+.field select:focus,.field input:focus,.field textarea:focus{outline:none;border-color:var(--orange);background:#fff;box-shadow:0 0 0 3px rgba(242,107,29,.12)}
 .wa-btn{width:100%;background:var(--wa);color:#fff;border:none;border-radius:11px;padding:13px;font-size:15px;font-weight:800;font-family:inherit;cursor:pointer;margin-top:6px}
+.navy-btn{width:100%;background:var(--navy);color:#fff;border:none;border-radius:11px;padding:12px;font-size:14.5px;font-weight:700;font-family:inherit;margin-top:8px;cursor:pointer}
+.ghost-btn{width:100%;background:#fff;color:var(--navy);border:1.5px solid var(--line);border-radius:11px;padding:11px;font-size:14px;font-weight:700;font-family:inherit;margin-top:8px;cursor:pointer}
 .hint{font-size:11.5px;color:var(--muted);text-align:center;margin-top:8px;line-height:1.6}
 .track-input{width:100%;background:var(--input);border:1px solid var(--line);border-radius:10px;padding:13px 12px;font-size:16px;font-weight:700;letter-spacing:1.6px;text-transform:uppercase;font-family:inherit}
-.dark-btn{width:100%;background:var(--navy);color:#fff;border:none;border-radius:10px;padding:12px;font-size:14.5px;font-weight:700;font-family:inherit;margin-top:10px;cursor:pointer}
 .badge{display:inline-block;margin-top:8px;padding:5px 11px;border-radius:999px;font-size:12px;font-weight:700}
 .badge.ok{background:#E3F5EC;color:var(--ok)}
 .badge.err{background:#FDECEA;color:var(--err)}
@@ -63,28 +65,53 @@ body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Tahoma,Arial,sans-s
 .contact-btn{display:block;width:100%;border:none;border-radius:10px;padding:13px;font-size:14.5px;font-weight:800;font-family:inherit;color:#fff;margin-bottom:10px;cursor:pointer;text-align:center;text-decoration:none}
 .contact-btn.wa{background:var(--wa)}
 .contact-btn.tel,.contact-btn.mail{background:var(--navy)}
-.contact-btn:last-child{margin-bottom:0}
-.tabbar{position:fixed;bottom:0;inset-inline:0;background:#fff;border-top:1px solid var(--line);display:flex;z-index:60;max-width:560px;margin:0 auto}
-.tabbar button{flex:1;background:none;border:none;padding:8px 2px 7px;display:flex;flex-direction:column;align-items:center;gap:2px;font-size:10.5px;font-weight:700;color:var(--muted);font-family:inherit;cursor:pointer}
-.tabbar button .ic{font-size:19px;line-height:1}
+.promo{background:#FFF4EC;border:1px solid #FFD9BF;border-radius:14px;padding:14px;margin-top:14px}
+.promo h3{font-size:14.5px;color:#8A3D08;font-weight:800;margin-bottom:6px}
+.promo p{font-size:12.5px;color:#8A3D08;line-height:1.6;margin-bottom:10px}
+.promo .btn-p{width:100%;background:var(--orange);color:#fff;border:none;border-radius:10px;padding:11px;font-size:14px;font-weight:800;font-family:inherit;cursor:pointer}
+/* Market */
+.m-tabs{display:flex;gap:6px;overflow-x:auto;padding-bottom:6px;margin-bottom:12px}
+.m-tabs::-webkit-scrollbar{display:none}
+.m-tab{flex:0 0 auto;padding:8px 13px;border-radius:999px;background:#fff;border:1.5px solid var(--line);font-size:12.5px;font-weight:700;color:var(--muted);font-family:inherit;cursor:pointer;white-space:nowrap}
+.m-tab.active{background:var(--navy);color:#fff;border-color:var(--navy)}
+.m-view{display:none}
+.m-view.active{display:block}
+.listing{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:13px;margin-bottom:10px}
+.listing-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:6px;gap:8px}
+.listing-title{font-size:14px;font-weight:800;color:var(--navy)}
+.listing-badge{font-size:10px;font-weight:800;padding:3px 8px;border-radius:999px;background:#FFF0E6;color:var(--orange)}
+.listing-badge.sea{background:#E0F2F1;color:var(--teal)}
+.listing-badge.road{background:#FEF3C7;color:#B45309}
+.listing-meta{font-size:12px;color:var(--muted);line-height:1.6}
+.listing-meta b{color:var(--text)}
+.empty{text-align:center;padding:26px 14px;color:var(--muted);font-size:13px;background:var(--card);border:1px dashed var(--line);border-radius:12px;line-height:1.7}
+.stats{display:grid;grid-template-columns:1fr 1fr 1fr;gap:8px;margin-bottom:12px}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:11px;padding:9px 6px;text-align:center}
+.stat b{display:block;font-size:18px;color:var(--navy);font-weight:800;line-height:1.1}
+.stat span{font-size:10px;color:var(--muted);font-weight:600}
+.tabbar{position:fixed;bottom:0;left:0;right:0;background:#fff;border-top:1px solid var(--line);display:flex;z-index:60;max-width:560px;margin:0 auto;padding-bottom:env(safe-area-inset-bottom)}
+.tabbar button{flex:1;background:none;border:none;padding:8px 1px 7px;display:flex;flex-direction:column;align-items:center;gap:2px;font-size:9.5px;font-weight:700;color:var(--muted);font-family:inherit;cursor:pointer}
+.tabbar button .ic{font-size:18px;line-height:1}
 .tabbar button.active{color:var(--orange)}
 </style>
 </head>
 <body>
 <div class="app">
 
-<section class="page active" id="page-home">
-  <div class="hero">
-    <div class="hero-top">
-      <button class="lang-btn" onclick="toggleLang()" id="langBtn">EN</button>
-      <div class="brand-wrap">
-        <div class="brand-text">
-          <h1 id="tBrandAr">مرسى جلوبال</h1>
-          <span id="tBrandEn">MERSA GLOBAL</span>
-        </div>
-        <div class="brand-logo">M</div>
-      </div>
+<header>
+  <div class="brand">
+    <div class="brand-logo">M</div>
+    <div>
+      <h1 id="tBrand">مرسى جلوبال</h1>
+      <span>MERSA GLOBAL</span>
     </div>
+  </div>
+  <button class="lang-btn" id="langBtn" onclick="toggleLang()">EN</button>
+</header>
+
+<!-- الرئيسية -->
+<section class="page active" id="page-home" style="padding:0">
+  <div class="hero">
     <div class="tagline" id="tTagline">نربط موانئ العالم بضاعتك</div>
     <div class="port-row">
       <div class="port-box"><label id="tFromLbl">من ميناء</label><select id="fromPort"></select></div>
@@ -92,17 +119,96 @@ body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Tahoma,Arial,sans-s
     </div>
     <div class="map-wrap">
       <svg id="map" viewBox="0 0 500 190" preserveAspectRatio="xMidYMid meet"></svg>
-      <div class="map-foot"><span id="tDistLabel">المسافة التقريبية (خط مباشر)</span><b id="distVal">410 كم</b></div>
+      <div class="map-foot"><span id="tDistLabel">المسافة التقريبية (خط مباشر)</span><b id="distVal">417 كم</b></div>
     </div>
     <div class="unvim" id="unvimBox" style="display:none"></div>
   </div>
   <div style="padding:14px 16px 24px">
     <button class="cta" onclick="openTab('quote')" id="tQuoteCta">اطلب عرض سعر</button>
-    <div class="page-title" id="tServicesTitle">خدماتنا</div>
+
+    <div class="promo">
+      <h3 id="tPromoTitle">🛒 سوق مرسى — جديد</h3>
+      <p id="tPromoText">اعرض شحنتك أو مساحة سفينتك أو شاحنتك، وتواصل مع الشاحنين والناقلين مباشرة عبر واتساب.</p>
+      <button class="btn-p" onclick="openTab('market')" id="tPromoBtn">ادخل إلى السوق</button>
+    </div>
+
+    <div class="page-title" id="tServicesTitle" style="margin-top:18px">خدماتنا</div>
     <div class="svc-grid" id="svcGrid"></div>
   </div>
 </section>
 
+<!-- السوق -->
+<section class="page" id="page-market">
+  <div class="page-title center"><span id="tMarketTitle">سوق مرسى</span><span class="sub" id="tMarketSub">طلبات الشحن • السفن • الشاحنات</span></div>
+
+  <div class="m-tabs">
+    <button class="m-tab active" data-mv="browse" onclick="openMarketView('browse',this)" id="mtBrowse">السوق</button>
+    <button class="m-tab" data-mv="cargo" onclick="openMarketView('cargo',this)" id="mtCargo">طلب شحن</button>
+    <button class="m-tab" data-mv="vessel" onclick="openMarketView('vessel',this)" id="mtVessel">مساحة سفينة</button>
+    <button class="m-tab" data-mv="truck" onclick="openMarketView('truck',this)" id="mtTruck">شاحنة/مسار</button>
+    <button class="m-tab" data-mv="my" onclick="openMarketView('my',this)" id="mtMy">طلباتي</button>
+  </div>
+
+  <div class="m-view active" id="mv-browse">
+    <div class="stats">
+      <div class="stat"><b id="sCargo">0</b><span id="sCargoLbl">طلبات شحن</span></div>
+      <div class="stat"><b id="sVessel">0</b><span id="sVesselLbl">سفن</span></div>
+      <div class="stat"><b id="sTruck">0</b><span id="sTruckLbl">شاحنات</span></div>
+    </div>
+    <div id="browseList"></div>
+    <div id="browseEmpty" class="empty" style="display:none"><span id="tEmptyBrowse">لا توجد إعلانات حالياً</span></div>
+  </div>
+
+  <div class="m-view" id="mv-cargo">
+    <div class="card">
+      <div class="form-grid">
+        <div class="field"><label id="tCFrom">من (الميناء/المدينة)</label><input id="cFrom" placeholder="جيبوتي"></div>
+        <div class="field"><label id="tCTo">إلى</label><input id="cTo" placeholder="الصليف"></div>
+        <div class="field full"><label id="tCargoType">نوع البضاعة</label><input id="cCargo" placeholder="مواد غذائية / ملابس / معدات"></div>
+        <div class="field"><label id="tWeight">الوزن/الحجم</label><input id="cWeight" placeholder="20 طن"></div>
+        <div class="field"><label id="tDate">جاهزة في</label><input id="cDate" type="date"></div>
+        <div class="field full"><label id="tCompany">اسم الشركة / اسمك</label><input id="cCompany"></div>
+        <div class="field full"><label id="tPhone">رقم الواتساب</label><input id="cPhone" type="tel" dir="ltr" placeholder="+967 7XX XXX XXX"></div>
+      </div>
+      <button class="wa-btn" onclick="submitCargo()" id="tSubmitCargo">نشر الطلب عبر واتساب</button>
+    </div>
+  </div>
+
+  <div class="m-view" id="mv-vessel">
+    <div class="card">
+      <div class="field"><label id="tVName">اسم السفينة / الشركة</label><input id="vName"></div>
+      <div class="form-grid">
+        <div class="field"><label id="tVFrom">من ميناء</label><input id="vFrom"></div>
+        <div class="field"><label id="tVTo">إلى ميناء</label><input id="vTo"></div>
+        <div class="field"><label id="tVCap">المساحة المتاحة</label><input id="vCap" placeholder="10 × 20 قدم"></div>
+        <div class="field"><label id="tVDate">الإبحار القادم</label><input id="vDate" type="date"></div>
+        <div class="field full"><label id="tVPhone">رقم الواتساب</label><input id="vPhone" type="tel" dir="ltr"></div>
+      </div>
+      <button class="wa-btn" onclick="submitVessel()" id="tSubmitVessel">نشر العرض عبر واتساب</button>
+    </div>
+  </div>
+
+  <div class="m-view" id="mv-truck">
+    <div class="card">
+      <div class="field"><label id="tTName">اسم الشركة / السائق</label><input id="tName"></div>
+      <div class="field"><label id="tTType">نوع الشاحنة/الحمولة</label><input id="tType" placeholder="دينا 10 طن"></div>
+      <div class="form-grid">
+        <div class="field"><label id="tTFrom">من</label><input id="tFrom" placeholder="صنعاء"></div>
+        <div class="field"><label id="tTTo">إلى</label><input id="tTo" placeholder="الحديدة"></div>
+        <div class="field"><label id="tTDate">متاحة في</label><input id="tDate" type="date"></div>
+        <div class="field"><label id="tTPhone">رقم الواتساب</label><input id="tPhone" type="tel" dir="ltr"></div>
+      </div>
+      <button class="wa-btn" onclick="submitTruck()" id="tSubmitTruck">نشر العرض عبر واتساب</button>
+    </div>
+  </div>
+
+  <div class="m-view" id="mv-my">
+    <div id="myList"></div>
+    <div id="myEmpty" class="empty" style="display:none"><span id="tMyEmpty">لم ترسل أي طلب بعد من هذا الجهاز.</span></div>
+  </div>
+</section>
+
+<!-- عرض سعر -->
 <section class="page" id="page-quote">
   <div class="page-title center" id="tQuoteTitle">اطلب عرض سعر</div>
   <div class="card">
@@ -132,6 +238,7 @@ body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Tahoma,Arial,sans-s
   </div>
 </section>
 
+<!-- تتبع -->
 <section class="page" id="page-track">
   <div class="page-title center" id="tTrackTitle">تتبع الحاوية</div>
   <div class="card">
@@ -140,11 +247,12 @@ body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Tahoma,Arial,sans-s
       <input id="trackInput" class="track-input" placeholder="MSCU 123456 7" maxlength="13" oninput="onTrackInput(this.value)">
     </div>
     <div id="trackMsg" style="text-align:center"></div>
-    <button class="dark-btn" onclick="submitTrack()" id="tTrackBtn">استعلم عن الحالة</button>
+    <button class="navy-btn" onclick="submitTrack()" id="tTrackBtn">استعلم عن الحالة</button>
   </div>
   <div class="card"><div id="stepsBox"></div></div>
 </section>
 
+<!-- تواصل -->
 <section class="page" id="page-contact">
   <div class="page-title center" id="tContactTitle">تواصل معنا</div>
   <div class="card">
@@ -153,15 +261,19 @@ body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Tahoma,Arial,sans-s
     <a class="contact-btn mail" href="mailto:fi818fj@gmail.com">Email</a>
     <div class="hint" id="tContactHint" style="margin-top:10px">فريق دعم متواجد للإجابة وتقديم عروض الأسعار فوراً.</div>
   </div>
+  <a href="privacy.html" style="text-decoration:none"><button class="ghost-btn" id="tPrivacy">🔒 سياسة الخصوصية</button></a>
+  <div class="hint" id="tVer" style="margin-top:16px">الإصدار 1.0.0</div>
 </section>
 
 <nav class="tabbar">
   <button class="active" data-tab="home" onclick="openTab('home',this)"><span class="ic">🌐</span><span id="navHome">الرئيسية</span></button>
+  <button data-tab="market" onclick="openTab('market',this)"><span class="ic">🛒</span><span id="navMarket">السوق</span></button>
   <button data-tab="quote" onclick="openTab('quote',this)"><span class="ic">📄</span><span id="navQuote">عرض سعر</span></button>
   <button data-tab="track" onclick="openTab('track',this)"><span class="ic">📍</span><span id="navTrack">تتبع</span></button>
   <button data-tab="contact" onclick="openTab('contact',this)"><span class="ic">💬</span><span id="navContact">تواصل</span></button>
 </nav>
 </div>
+
 <script>
 const CONFIG={whatsapp:'967715818818',email:'fi818fj@gmail.com',version:'1.0.0'};
 const PORTS=[
@@ -190,114 +302,4 @@ const PORTS=[
   {c:'CMB',ar:'كولومبو',en:'Colombo',lat:6.93,lon:79.85}
 ];
 const T={
-ar:{tagline:'نربط موانئ العالم بضاعتك',fromLbl:'من ميناء',toLbl:'إلى ميناء',distLbl:'المسافة التقريبية (خط مباشر)',km:'كم',cta:'اطلب عرض سعر',servicesTitle:'خدماتنا',
-svc:[['📦','حاويات FCL / LCL','20 و40 قدم وشحن مجمع'],['❄️','حاويات مبردة','أغذية وأدوية بحرارة منضبطة'],['🚗','سيارات ومعدات','شحن رورو وبضائع ثقيلة'],['🧾','تخليص جمركي','في موانئ الانطلاق والوصول'],['🏗️','شحن مشاريع','بضائع فائقة الحجم والوزن'],['🛡️','تأمين الشحنات','تغطية أثناء الرحلة']],
-quoteTitle:'اطلب عرض سعر',qFrom:'من ميناء',qTo:'إلى ميناء',qCargo:'نوع الشحن',qInco:'Incoterm',qCont:'استعلام عن الحاوية رقم',qQty:'العدد',qDesc:'وصف البضاعة',qName:'الاسم',qPhone:'الهاتف',qSend:'أرسل الطلب عبر واتساب',qHint:'يفتح واتساب برسالة جاهزة ولا يُرسل شيء قبل ضغطك إرسال هناك.',
-trackTitle:'تتبع الحاوية',trackLbl:'رقم الحاوية (4 حروف + 7 أرقام)',trackBtn:'استعلم عن الحالة',trackOk:'رقم حاوية صحيح وفق ISO 6346',trackErr:'رقم الحاوية غير صحيح — تحقق من الأحرف والأرقام',
-steps:[['استلام وتحميل','استلام البضاعة في ميناء الانطلاق'],['التخليص والوثائق','إنهاء إجراءات التصدير'],['في البحر','إشعار عند المغادرة'],['الوصول والتفريغ','إشعار عند الرسو'],['التسليم','التخليص والتسليم للمستلم']],
-contactTitle:'تواصل معنا',waBtn:'محادثة واتساب',telBtn:'اتصال هاتفي',contactHint:'فريق دعم متواجد للإجابة وتقديم عروض الأسعار فوراً.',
-unvim:'⚠️ <b>تنبيه نظامي:</b> الشحن إلى ميناء الصليف أو رأس عيسى يتطلب تصريحًا مسبقًا من آلية التحقق والتفتيش الأممية (UNVIM) في جيبوتي وفق قرار مجلس الأمن 2216.',
-nav:['الرئيسية','عرض سعر','تتبع','تواصل']},
-en:{tagline:'Connecting the world’s ports to your cargo',fromLbl:'From port',toLbl:'To port',distLbl:'Approx. distance (straight line)',km:'km',cta:'Request a Quote',servicesTitle:'Our Services',
-svc:[['📦','FCL / LCL Containers','20ft & 40ft and groupage'],['❄️','Reefer Containers','Temperature-controlled cargo'],['🚗','Vehicles & Equipment','RoRo and heavy cargo'],['🧾','Customs Clearance','At origin and destination ports'],['🏗️','Project Cargo','Oversized and heavy-lift'],['🛡️','Cargo Insurance','All-risk coverage in transit']],
-quoteTitle:'Request a Quote',qFrom:'From port',qTo:'To port',qCargo:'Cargo type',qInco:'Incoterm',qCont:'Container enquiry no.',qQty:'Quantity',qDesc:'Cargo description',qName:'Name',qPhone:'Phone',qSend:'Send via WhatsApp',qHint:'WhatsApp opens with a pre-filled message — nothing is sent until you press send.',
-trackTitle:'Container Tracking',trackLbl:'Container number (4 letters + 7 digits)',trackBtn:'Check status',trackOk:'Valid container number per ISO 6346',trackErr:'Invalid container number — check letters and digits',
-steps:[['Pickup & Loading','Cargo received at origin port'],['Clearance & Documents','Export formalities completed'],['At Sea','Departure notification'],['Arrival & Discharge','Berthing notification'],['Delivery','Clearance and delivery to consignee']],
-contactTitle:'Contact Us',waBtn:'WhatsApp Chat',telBtn:'Phone Call',contactHint:'Our support team is ready to answer and provide quotes immediately.',
-unvim:'⚠️ <b>Regulatory notice:</b> Shipping to Salif or Ras Isa requires prior UNVIM clearance in Djibouti under UNSC Resolution 2216.',
-nav:['Home','Quote','Track','Contact']}
-};
-let LANG=localStorage.getItem('mg_lang')||'ar';
-const $=id=>document.getElementById(id);
-function haversineKm(a,b){const R=6371,dLat=(b.lat-a.lat)*Math.PI/180,dLon=(b.lon-a.lon)*Math.PI/180,p1=a.lat*Math.PI/180,p2=b.lat*Math.PI/180,h=Math.sin(dLat/2)**2+Math.cos(p1)*Math.cos(p2)*Math.sin(dLon/2)**2;return 2*R*Math.asin(Math.sqrt(h))}
-function applyLang(){
-  const t=T[LANG];
-  document.documentElement.lang=LANG;
-  document.documentElement.dir=LANG==='ar'?'rtl':'ltr';
-  $('langBtn').textContent=LANG==='ar'?'EN':'ع';
-  $('tTagline').textContent=t.tagline;$('tFromLbl').textContent=t.fromLbl;$('tToLbl').textContent=t.toLbl;
-  $('tDistLabel').textContent=t.distLbl;$('tQuoteCta').textContent=t.cta;$('tServicesTitle').textContent=t.servicesTitle;
-  $('tQuoteTitle').textContent=t.quoteTitle;$('tQFrom').textContent=t.qFrom;$('tQTo').textContent=t.qTo;
-  $('tQCargo').textContent=t.qCargo;$('tQInco').textContent=t.qInco;$('tQCont').textContent=t.qCont;
-  $('tQQty').textContent=t.qQty;$('tQDesc').textContent=t.qDesc;$('tQName').textContent=t.qName;
-  $('tQPhone').textContent=t.qPhone;$('tQSend').textContent=t.qSend;$('tQHint').textContent=t.qHint;
-  $('tTrackTitle').textContent=t.trackTitle;$('tTrackLbl').textContent=t.trackLbl;$('tTrackBtn').textContent=t.trackBtn;
-  $('tContactTitle').textContent=t.contactTitle;$('tWaBtn').textContent=t.waBtn;$('tTelBtn').textContent=t.telBtn;$('tContactHint').textContent=t.contactHint;
-  $('navHome').textContent=t.nav[0];$('navQuote').textContent=t.nav[1];$('navTrack').textContent=t.nav[2];$('navContact').textContent=t.nav[3];
-  $('svcGrid').innerHTML=t.svc.map(([ic,ttl,sub])=>`<div class="svc"><span class="ico">${ic}</span><b>${ttl}</b><span>${sub}</span></div>`).join('');
-  $('stepsBox').innerHTML=t.steps.map(([ttl,sub])=>`<div class="step"><span class="dot"></span><div class="step-txt"><b>${ttl}</b><span>${sub}</span></div></div>`).join('');
-  $('unvimBox').innerHTML=t.unvim;
-  fillSelects();drawMap();
-}
-function toggleLang(){LANG=LANG==='ar'?'en':'ar';localStorage.setItem('mg_lang',LANG);applyLang()}
-function fillSelects(){
-  ['fromPort','toPort','qFrom','qTo'].forEach(id=>{
-    const sel=$(id);if(!sel)return;const prev=sel.value;sel.innerHTML='';
-    PORTS.forEach((p,i)=>sel.add(new Option(LANG==='ar'?p.ar:p.en,i)));
-    sel.value=prev!==''?prev:(id==='fromPort'||id==='qFrom'?0:1);
-  });
-  $('fromPort').onchange=$('toPort').onchange=()=>{syncQuotePorts();drawMap()};
-}
-function syncQuotePorts(){$('qFrom').value=$('fromPort').value;$('qTo').value=$('toPort').value}
-function drawMap(){
-  const a=PORTS[+$('fromPort').value],b=PORTS[+$('toPort').value],W=500,H=190;
-  const lonMin=-20,lonMax=130,latMin=-40,latMax=65;
-  const px=lon=>((lon-lonMin)/(lonMax-lonMin))*W,py=lat=>((latMax-lat)/(latMax-latMin))*H;
-  let s=`<rect width="${W}" height="${H}" fill="#0D2B40"/>`;
-  for(let x=0;x<=W;x+=40)s+=`<line x1="${x}" y1="0" x2="${x}" y2="${H}" stroke="#1A415A"/>`;
-  for(let y=0;y<=H;y+=30)s+=`<line x1="0" y1="${y}" x2="${W}" y2="${y}" stroke="#1A415A"/>`;
-  PORTS.forEach(p=>{const x=px(p.lon),y=py(p.lat);if(x>5&&x<W-5&&y>5&&y<H-5)s+=`<circle cx="${x}" cy="${y}" r="2.2" fill="#6E97B3"/>`});
-  const x1=px(a.lon),y1=py(a.lat),x2=px(b.lon),y2=py(b.lat);
-  s+=`<line x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}" stroke="#F26B1D" stroke-width="2.2" stroke-dasharray="5 4"/>`;
-  s+=`<g transform="translate(${(x1+x2)/2},${(y1+y2)/2})"><circle r="9" fill="#fff" stroke="#F26B1D" stroke-width="3"/><circle r="3.2" fill="#F26B1D"/></g>`;
-  s+=`<circle cx="${x1}" cy="${y1}" r="4" fill="#fff" stroke="#F26B1D" stroke-width="2"/><circle cx="${x2}" cy="${y2}" r="4" fill="#fff" stroke="#F26B1D" stroke-width="2"/>`;
-  $('map').innerHTML=s;
-  const km=Math.round(haversineKm(a,b));
-  $('distVal').textContent=km.toLocaleString()+' '+T[LANG].km;
-  const hit=['SAL','HOD'].includes(a.c)||['SAL','HOD'].includes(b.c);
-  $('unvimBox').style.display=hit?'block':'none';
-}
-function openTab(name,btn){
-  document.querySelectorAll('section.page').forEach(p=>p.classList.remove('active'));
-  $('page-'+name).classList.add('active');
-  document.querySelectorAll('.tabbar button').forEach(b=>b.classList.remove('active'));
-  if(btn)btn.classList.add('active');else document.querySelector(`.tabbar button[data-tab="${name}"]`)?.classList.add('active');
-  if(name==='quote')syncQuotePorts();
-  window.scrollTo({top:0,behavior:'smooth'});
-}
-function waOpen(msg){window.open(`https://wa.me/${CONFIG.whatsapp}`+(msg?'?text='+encodeURIComponent(msg):''),'_blank')}
-function submitQuote(){
-  const a=PORTS[+$('qFrom').value],b=PORTS[+$('qTo').value],L=LANG,km=Math.round(haversineKm(a,b));
-  let msg=L==='ar'?`📋 *طلب عرض سعر — مرسى جلوبال*\n\nمن: ${a.ar}\nإلى: ${b.ar}\nالمسافة التقريبية: ${km} كم\n`:`📋 *Quote Request — Mersa Global*\n\nFrom: ${a.en}\nTo: ${b.en}\nApprox. distance: ${km} km\n`;
-  msg+=L==='ar'?`نوع الشحن: ${$('qCargo').value}\nIncoterm: ${$('qInco').value}\nالعدد: ${$('qQty').value||'1'}\n`:`Cargo: ${$('qCargo').value}\nIncoterm: ${$('qInco').value}\nQuantity: ${$('qQty').value||'1'}\n`;
-  if($('qCont').value.trim())msg+=(L==='ar'?`استعلام حاوية: ${$('qCont').value.trim().toUpperCase()}\n`:`Container: ${$('qCont').value.trim().toUpperCase()}\n`);
-  if($('qDesc').value.trim())msg+=(L==='ar'?`الوصف: ${$('qDesc').value.trim()}\n`:`Description: ${$('qDesc').value.trim()}\n`);
-  if($('qName').value.trim())msg+=(L==='ar'?`الاسم: ${$('qName').value.trim()}\n`:`Name: ${$('qName').value.trim()}\n`);
-  if($('qPhone').value.trim())msg+=(L==='ar'?`الهاتف: ${$('qPhone').value.trim()}\n`:`Phone: ${$('qPhone').value.trim()}\n`);
-  msg+=L==='ar'?'\nيرجى تزويدي بعرض السعر والتوافر. شكرًا.':'\nPlease send me a quotation and availability. Thank you.';
-  waOpen(msg);
-}
-const LV={A:10,B:12,C:13,D:14,E:15,F:16,G:17,H:18,I:19,J:20,K:21,L:23,M:24,N:25,O:26,P:27,Q:28,R:29,S:30,T:31,U:32,V:34,W:35,X:36,Y:37,Z:38};
-function normC(raw){return raw.toUpperCase().replace(/[^A-Z0-9]/g,'')}
-function validateC(raw){
-  const c=normC(raw);if(!/^[A-Z]{4}\d{7}$/.test(c))return{ok:false,code:c};
-  let sum=0;for(let i=0;i<10;i++){const v=i<4?LV[c[i]]:+c[i];sum+=v*(2**i)}
-  const rem=sum%11,exp=rem===10?0:rem;return{ok:+c[10]===exp,code:c};
-}
-function onTrackInput(val){
-  const box=$('trackMsg'),c=normC(val);if(c.length<11){box.innerHTML='';return}
-  const r=validateC(val);
-  box.innerHTML=r.ok?`<div class="badge ok">✅ ${T[LANG].trackOk}</div>`:`<div class="badge err">❌ ${T[LANG].trackErr}</div>`;
-}
-function submitTrack(){
-  const r=validateC($('trackInput').value),box=$('trackMsg');
-  if(!r.ok){box.innerHTML=`<div class="badge err">❌ ${T[LANG].trackErr}</div>`;return}
-  box.innerHTML=`<div class="badge ok">✅ ${T[LANG].trackOk}</div>`;
-  const msg=LANG==='ar'?`📦 *استعلام عن حاوية — مرسى جلوبال*\n\nرقم الحاوية: ${r.code}\n\nيرجى تزويدي بحالة الشحنة الحالية.`:`📦 *Container Enquiry — Mersa Global*\n\nContainer No: ${r.code}\n\nPlease provide current shipment status.`;
-  setTimeout(()=>waOpen(msg),200);
-}
-if('serviceWorker' in navigator)window.addEventListener('load',()=>navigator.serviceWorker.register('sw.js').catch(()=>{}));
-applyLang();
-</script>
-</body>
-</html>
+ar:{brand:'مرسى جلوبال',ta
