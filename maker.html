@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>أيقونات مرسى جلوبال</title>
+<style>
+body{font-family:sans-serif;background:#081F2F;color:#fff;text-align:center;padding:30px 20px;margin:0}
+.preview{width:170px;height:170px;margin:20px auto;border-radius:38px;overflow:hidden;box-shadow:0 6px 24px rgba(0,0,0,.45)}
+button{display:block;width:100%;max-width:320px;margin:16px auto;padding:16px;border:none;border-radius:12px;font-size:17px;font-weight:bold;background:#F26B1D;color:#fff;cursor:pointer}
+.hint{font-size:13px;color:#9BB5C7;margin-top:24px;line-height:1.7}
+</style>
+</head>
+<body>
+<h2>أيقونات تطبيق مرسى جلوبال</h2>
+<div class="preview" id="prev"></div>
+<button onclick="make(192)">⬇️ تنزيل icon-192.png</button>
+<button onclick="make(512)">⬇️ تنزيل icon-512.png</button>
+<p class="hint">بعد التنزيل ارفع الصورتين إلى المستودع عبر رابط الرفع في GitHub.</p>
+
+<script>
+const svg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><rect width="512" height="512" rx="112" fill="#F26B1D"/><path d="M128 368V176c0-18 14-32 32-32h10c14 0 26 7 33 19l34 58 34-58c7-12 19-19 33-19h10c18 0 32 14 32 32v192h-52V236l-42 72h-30l-42-72v132z" fill="#FFFFFF"/></svg>`;
+document.getElementById('prev').innerHTML = svg;
+
+function make(size){
+  const img = new Image();
+  const blob = new Blob([svg], {type:'image/svg+xml;charset=utf-8'});
+  const url = URL.createObjectURL(blob);
+  img.onload = () => {
+    const c = document.createElement('canvas');
+    c.width = c.height = size;
+    c.getContext('2d').drawImage(img, 0, 0, size, size);
+    URL.revokeObjectURL(url);
+    c.toBlob(b => {
+      const a = document.createElement('a');
+      a.href = URL.createObjectURL(b);
+      a.download = 'icon-' + size + '.png';
+      document.body.appendChild(a);
+      a.click();
+      document.body.removeChild(a);
+    }, 'image/png');
+  };
+  img.src = url;
+}
+</script>
+</body>
+</html>
