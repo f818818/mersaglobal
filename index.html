@@ -69,7 +69,6 @@ header{background:var(--navy);color:#fff;padding:12px 16px;position:sticky;top:0
 .promo h3{font-size:14.5px;color:#8A3D08;font-weight:800;margin-bottom:6px}
 .promo p{font-size:12.5px;color:#8A3D08;line-height:1.6;margin-bottom:10px}
 .promo .btn-p{width:100%;background:var(--orange);color:#fff;border:none;border-radius:10px;padding:11px;font-size:14px;font-weight:800;font-family:inherit;cursor:pointer}
-/* Market */
 .m-tabs{display:flex;gap:6px;overflow-x:auto;padding-bottom:6px;margin-bottom:12px}
 .m-tabs::-webkit-scrollbar{display:none}
 .m-tab{flex:0 0 auto;padding:8px 13px;border-radius:999px;background:#fff;border:1.5px solid var(--line);font-size:12.5px;font-weight:700;color:var(--muted);font-family:inherit;cursor:pointer;white-space:nowrap}
@@ -95,9 +94,8 @@ header{background:var(--navy);color:#fff;padding:12px 16px;position:sticky;top:0
 .tabbar button.active{color:var(--orange)}
 </style>
 </head>
-<body>
+  <body>
 <div class="app">
-
 <header>
   <div class="brand">
     <div class="brand-logo">M</div>
@@ -109,7 +107,6 @@ header{background:var(--navy);color:#fff;padding:12px 16px;position:sticky;top:0
   <button class="lang-btn" id="langBtn" onclick="toggleLang()">EN</button>
 </header>
 
-<!-- الرئيسية -->
 <section class="page active" id="page-home" style="padding:0">
   <div class="hero">
     <div class="tagline" id="tTagline">نربط موانئ العالم بضاعتك</div>
@@ -125,22 +122,18 @@ header{background:var(--navy);color:#fff;padding:12px 16px;position:sticky;top:0
   </div>
   <div style="padding:14px 16px 24px">
     <button class="cta" onclick="openTab('quote')" id="tQuoteCta">اطلب عرض سعر</button>
-
     <div class="promo">
       <h3 id="tPromoTitle">🛒 سوق مرسى — جديد</h3>
       <p id="tPromoText">اعرض شحنتك أو مساحة سفينتك أو شاحنتك، وتواصل مع الشاحنين والناقلين مباشرة عبر واتساب.</p>
       <button class="btn-p" onclick="openTab('market')" id="tPromoBtn">ادخل إلى السوق</button>
     </div>
-
     <div class="page-title" id="tServicesTitle" style="margin-top:18px">خدماتنا</div>
     <div class="svc-grid" id="svcGrid"></div>
   </div>
 </section>
 
-<!-- السوق -->
 <section class="page" id="page-market">
   <div class="page-title center"><span id="tMarketTitle">سوق مرسى</span><span class="sub" id="tMarketSub">طلبات الشحن • السفن • الشاحنات</span></div>
-
   <div class="m-tabs">
     <button class="m-tab active" data-mv="browse" onclick="openMarketView('browse',this)" id="mtBrowse">السوق</button>
     <button class="m-tab" data-mv="cargo" onclick="openMarketView('cargo',this)" id="mtCargo">طلب شحن</button>
@@ -148,7 +141,6 @@ header{background:var(--navy);color:#fff;padding:12px 16px;position:sticky;top:0
     <button class="m-tab" data-mv="truck" onclick="openMarketView('truck',this)" id="mtTruck">شاحنة/مسار</button>
     <button class="m-tab" data-mv="my" onclick="openMarketView('my',this)" id="mtMy">طلباتي</button>
   </div>
-
   <div class="m-view active" id="mv-browse">
     <div class="stats">
       <div class="stat"><b id="sCargo">0</b><span id="sCargoLbl">طلبات شحن</span></div>
@@ -158,7 +150,6 @@ header{background:var(--navy);color:#fff;padding:12px 16px;position:sticky;top:0
     <div id="browseList"></div>
     <div id="browseEmpty" class="empty" style="display:none"><span id="tEmptyBrowse">لا توجد إعلانات حالياً</span></div>
   </div>
-
   <div class="m-view" id="mv-cargo">
     <div class="card">
       <div class="form-grid">
@@ -173,7 +164,6 @@ header{background:var(--navy);color:#fff;padding:12px 16px;position:sticky;top:0
       <button class="wa-btn" onclick="submitCargo()" id="tSubmitCargo">نشر الطلب عبر واتساب</button>
     </div>
   </div>
-
   <div class="m-view" id="mv-vessel">
     <div class="card">
       <div class="field"><label id="tVName">اسم السفينة / الشركة</label><input id="vName"></div>
@@ -187,7 +177,6 @@ header{background:var(--navy);color:#fff;padding:12px 16px;position:sticky;top:0
       <button class="wa-btn" onclick="submitVessel()" id="tSubmitVessel">نشر العرض عبر واتساب</button>
     </div>
   </div>
-
   <div class="m-view" id="mv-truck">
     <div class="card">
       <div class="field"><label id="tTName">اسم الشركة / السائق</label><input id="tName"></div>
@@ -201,14 +190,12 @@ header{background:var(--navy);color:#fff;padding:12px 16px;position:sticky;top:0
       <button class="wa-btn" onclick="submitTruck()" id="tSubmitTruck">نشر العرض عبر واتساب</button>
     </div>
   </div>
-
   <div class="m-view" id="mv-my">
     <div id="myList"></div>
     <div id="myEmpty" class="empty" style="display:none"><span id="tMyEmpty">لم ترسل أي طلب بعد من هذا الجهاز.</span></div>
   </div>
 </section>
 
-<!-- عرض سعر -->
 <section class="page" id="page-quote">
   <div class="page-title center" id="tQuoteTitle">اطلب عرض سعر</div>
   <div class="card">
@@ -238,7 +225,6 @@ header{background:var(--navy);color:#fff;padding:12px 16px;position:sticky;top:0
   </div>
 </section>
 
-<!-- تتبع -->
 <section class="page" id="page-track">
   <div class="page-title center" id="tTrackTitle">تتبع الحاوية</div>
   <div class="card">
@@ -252,7 +238,6 @@ header{background:var(--navy);color:#fff;padding:12px 16px;position:sticky;top:0
   <div class="card"><div id="stepsBox"></div></div>
 </section>
 
-<!-- تواصل -->
 <section class="page" id="page-contact">
   <div class="page-title center" id="tContactTitle">تواصل معنا</div>
   <div class="card">
@@ -273,8 +258,7 @@ header{background:var(--navy);color:#fff;padding:12px 16px;position:sticky;top:0
   <button data-tab="contact" onclick="openTab('contact',this)"><span class="ic">💬</span><span id="navContact">تواصل</span></button>
 </nav>
 </div>
-
-<script>
+    <script>
 const CONFIG={whatsapp:'967715818818',email:'fi818fj@gmail.com',version:'1.0.0'};
 const PORTS=[
   {c:'DJI',ar:'جيبوتي',en:'Djibouti',lat:11.60,lon:43.15},
@@ -302,4 +286,190 @@ const PORTS=[
   {c:'CMB',ar:'كولومبو',en:'Colombo',lat:6.93,lon:79.85}
 ];
 const T={
-ar:{brand:'مرسى جلوبال',ta
+ar:{brand:'مرسى جلوبال',tagline:'نربط موانئ العالم بضاعتك',fromLbl:'من ميناء',toLbl:'إلى ميناء',distLbl:'المسافة التقريبية (خط مباشر)',km:'كم',quoteCta:'اطلب عرض سعر',
+promoTitle:'🛒 سوق مرسى — جديد',promoText:'اعرض شحنتك أو مساحة سفينتك أو شاحنتك، وتواصل مع الشاحنين والناقلين مباشرة عبر واتساب.',promoBtn:'ادخل إلى السوق',
+servicesTitle:'خدماتنا',
+svc:[['📦','حاويات FCL / LCL','20 و40 قدم وشحن مجمع'],['❄️','حاويات مبردة','أغذية وأدوية بحرارة منضبطة'],['🚗','سيارات ومعدات','شحن رورو وبضائع ثقيلة'],['🧾','تخليص جمركي','في موانئ الانطلاق والوصول'],['🏗️','شحن مشاريع','بضائع فائقة الحجم والوزن'],['🛡️','تأمين الشحنات','تغطية أثناء الرحلة']],
+marketTitle:'سوق مرسى',marketSub:'طلبات الشحن • السفن • الشاحنات',mtBrowse:'السوق',mtCargo:'طلب شحن',mtVessel:'مساحة سفينة',mtTruck:'شاحنة/مسار',mtMy:'طلباتي',
+cargoLbl:'طلبات شحن',vesselLbl:'سفن',truckLbl:'شاحنات',emptyBrowse:'لا توجد إعلانات حالياً',
+cFrom:'من (الميناء/المدينة)',cTo:'إلى',cargoType:'نوع البضاعة',weight:'الوزن/الحجم',date:'جاهزة في',company:'اسم الشركة / اسمك',phone:'رقم الواتساب',
+submitCargo:'نشر الطلب عبر واتساب',
+vName:'اسم السفينة / الشركة',vFrom:'من ميناء',vTo:'إلى ميناء',vCap:'المساحة المتاحة',vDate:'الإبحار القادم',vPhone:'رقم الواتساب',submitVessel:'نشر العرض عبر واتساب',
+tName:'اسم الشركة / السائق',tType:'نوع الشاحنة/الحمولة',tFrom:'من',tTo:'إلى',tDate:'متاحة في',tPhone:'رقم الواتساب',submitTruck:'نشر العرض عبر واتساب',
+myEmpty:'لم ترسل أي طلب بعد من هذا الجهاز.',resend:'إعادة الإرسال',delete:'حذف',badgeCargo:'طلب شحن',badgeVessel:'سفينة',badgeTruck:'شاحنة',contact:'تواصل',
+quoteTitle:'اطلب عرض سعر',qFrom:'من ميناء',qTo:'إلى ميناء',qCargo:'نوع الشحن',qInco:'Incoterm',qCont:'استعلام عن الحاوية رقم',qQty:'العدد',qDesc:'وصف البضاعة',qName:'الاسم',qPhone:'الهاتف',qSend:'أرسل الطلب عبر واتساب',qHint:'يفتح واتساب برسالة جاهزة ولا يُرسل شيء قبل ضغطك إرسال هناك.',
+trackTitle:'تتبع الحاوية',trackLbl:'رقم الحاوية (4 حروف + 7 أرقام)',trackBtn:'استعلم عن الحالة',trackOk:'رقم حاوية صحيح وفق ISO 6346',trackErr:'رقم الحاوية غير صحيح — تحقق من الأحرف والأرقام',
+steps:[['استلام وتحميل','استلام البضاعة في ميناء الانطلاق'],['التخليص والوثائق','إنهاء إجراءات التصدير'],['في البحر','إشعار عند المغادرة'],['الوصول والتفريغ','إشعار عند الرسو'],['التسليم','التخليص والتسليم للمستلم']],
+contactTitle:'تواصل معنا',waBtn:'محادثة واتساب',telBtn:'اتصال هاتفي',contactHint:'فريق دعم متواجد للإجابة وتقديم عروض الأسعار فوراً.',
+unvim:'⚠️ <b>تنبيه نظامي:</b> الشحن إلى ميناء الصليف أو رأس عيسى يتطلب تصريحًا مسبقًا من آلية التحقق والتفتيش الأممية (UNVIM) في جيبوتي وفق قرار مجلس الأمن 2216.',
+privacy:'🔒 سياسة الخصوصية',ver:'الإصدار 1.0.0',nav:['الرئيسية','السوق','عرض سعر','تتبع','تواصل']},
+en:{brand:'Mersa Global',tagline:'Connecting the world’s ports to your cargo',fromLbl:'From port',toLbl:'To port',distLbl:'Approx. distance (straight line)',km:'km',quoteCta:'Request a Quote',
+promoTitle:'🛒 Mersa Market — New',promoText:'Offer your cargo, vessel space or truck, and connect directly with shippers and carriers via WhatsApp.',promoBtn:'Enter the market',
+servicesTitle:'Our Services',
+svc:[['📦','FCL / LCL Containers','20ft & 40ft and groupage'],['❄️','Reefer Containers','Temperature-controlled cargo'],['🚗','Vehicles & Equipment','RoRo and heavy cargo'],['🧾','Customs Clearance','At origin and destination ports'],['🏗️','Project Cargo','Oversized and heavy-lift'],['🛡️','Cargo Insurance','All-risk coverage in transit']],
+marketTitle:'Mersa Market',marketSub:'Cargo requests • Vessels • Trucks',mtBrowse:'Market',mtCargo:'Cargo request',mtVessel:'Vessel space',mtTruck:'Truck/route',mtMy:'My items',
+cargoLbl:'Cargo',vesselLbl:'Vessels',truckLbl:'Trucks',emptyBrowse:'No listings yet',
+cFrom:'From (port/city)',cTo:'To',cargoType:'Cargo type',weight:'Weight/size',date:'Ready on',company:'Company / your name',phone:'WhatsApp number',submitCargo:'Publish via WhatsApp',
+vName:'Vessel / company',vFrom:'From port',vTo:'To port',vCap:'Available capacity',vDate:'Next sailing',vPhone:'WhatsApp number',submitVessel:'Publish via WhatsApp',
+tName:'Company / driver',tType:'Truck / capacity',tFrom:'From',tTo:'To',tDate:'Available on',tPhone:'WhatsApp number',submitTruck:'Publish via WhatsApp',
+myEmpty:'You have not submitted anything yet.',resend:'Resend',delete:'Delete',badgeCargo:'Cargo',badgeVessel:'Vessel',badgeTruck:'Truck',contact:'Contact',
+quoteTitle:'Request a Quote',qFrom:'From port',qTo:'To port',qCargo:'Cargo type',qInco:'Incoterm',qCont:'Container no.',qQty:'Quantity',qDesc:'Description',qName:'Name',qPhone:'Phone',qSend:'Send via WhatsApp',qHint:'WhatsApp opens with a pre-filled message — nothing sent until you press send.',
+trackTitle:'Container Tracking',trackLbl:'Container number (4 letters + 7 digits)',trackBtn:'Check status',trackOk:'Valid container number per ISO 6346',trackErr:'Invalid container number',
+steps:[['Pickup & Loading','Cargo received at origin port'],['Clearance & Documents','Export formalities completed'],['At Sea','Departure notification'],['Arrival & Discharge','Berthing notification'],['Delivery','Clearance and delivery to consignee']],
+contactTitle:'Contact Us',waBtn:'WhatsApp Chat',telBtn:'Phone Call',contactHint:'Our support team is ready to answer and quote.',
+unvim:'⚠️ <b>Regulatory notice:</b> Shipping to Salif or Ras Isa requires prior UNVIM clearance in Djibouti under UNSC Resolution 2216.',
+privacy:'🔒 Privacy Policy',ver:'Version 1.0.0',nav:['Home','Market','Quote','Track','Contact']}
+};
+let LANG=localStorage.getItem('mg_lang')||'ar';
+let LISTINGS={cargo:[],vessel:[],truck:[]};
+const $=id=>document.getElementById(id);
+
+function haversineKm(a,b){const R=6371,dLat=(b.lat-a.lat)*Math.PI/180,dLon=(b.lon-a.lon)*Math.PI/180,p1=a.lat*Math.PI/180,p2=b.lat*Math.PI/180,h=Math.sin(dLat/2)**2+Math.cos(p1)*Math.cos(p2)*Math.sin(dLon/2)**2;return 2*R*Math.asin(Math.sqrt(h));}
+
+function applyLang(){
+  const t=T[LANG];
+  document.documentElement.lang=LANG;
+  document.documentElement.dir=LANG==='ar'?'rtl':'ltr';
+  $('langBtn').textContent=LANG==='ar'?'EN':'ع';
+  const set=(id,v)=>{const e=$(id);if(e)e.innerHTML=v;};
+  set('tBrand',t.brand);set('tTagline',t.tagline);set('tFromLbl',t.fromLbl);set('tToLbl',t.toLbl);
+  set('tDistLabel',t.distLbl);set('tQuoteCta',t.quoteCta);set('tPromoTitle',t.promoTitle);set('tPromoText',t.promoText);set('tPromoBtn',t.promoBtn);
+  set('tServicesTitle',t.servicesTitle);
+  set('tMarketTitle',t.marketTitle);set('tMarketSub',t.marketSub);
+  set('mtBrowse',t.mtBrowse);set('mtCargo',t.mtCargo);set('mtVessel',t.mtVessel);set('mtTruck',t.mtTruck);set('mtMy',t.mtMy);
+  set('sCargoLbl',t.cargoLbl);set('sVesselLbl',t.vesselLbl);set('sTruckLbl',t.truckLbl);set('tEmptyBrowse',t.emptyBrowse);
+  set('tCFrom',t.cFrom);set('tCTo',t.cTo);set('tCargoType',t.cargoType);set('tWeight',t.weight);set('tDate',t.date);set('tCompany',t.company);set('tPhone',t.phone);set('tSubmitCargo',t.submitCargo);
+  set('tVName',t.vName);set('tVFrom',t.vFrom);set('tVTo',t.vTo);set('tVCap',t.vCap);set('tVDate',t.vDate);set('tVPhone',t.vPhone);set('tSubmitVessel',t.submitVessel);
+  set('tTName',t.tName);set('tTType',t.tType);set('tTFrom',t.tFrom);set('tTTo',t.tTo);set('tTDate',t.tDate);set('tTPhone',t.tPhone);set('tSubmitTruck',t.submitTruck);
+  set('tMyEmpty',t.myEmpty);
+  set('tQuoteTitle',t.quoteTitle);set('tQFrom',t.qFrom);set('tQTo',t.qTo);set('tQCargo',t.qCargo);set('tQInco',t.qInco);set('tQCont',t.qCont);set('tQQty',t.qQty);set('tQDesc',t.qDesc);set('tQName',t.qName);set('tQPhone',t.qPhone);set('tQSend',t.qSend);set('tQHint',t.qHint);
+  set('tTrackTitle',t.trackTitle);set('tTrackLbl',t.trackLbl);set('tTrackBtn',t.trackBtn);
+  set('tContactTitle',t.contactTitle);set('tWaBtn',t.waBtn);set('tTelBtn',t.telBtn);set('tContactHint',t.contactHint);
+  set('tPrivacy',t.privacy);set('tVer',t.ver);
+  set('navHome',t.nav[0]);set('navMarket',t.nav[1]);set('navQuote',t.nav[2]);set('navTrack',t.nav[3]);set('navContact',t.nav[4]);
+  $('svcGrid').innerHTML=t.svc.map(([ic,ttl,sub])=>`<div class="svc"><span class="ico">${ic}</span><b>${ttl}</b><span>${sub}</span></div>`).join('');
+  $('stepsBox').innerHTML=t.steps.map(([ttl,sub])=>`<div class="step"><span class="dot"></span><div class="step-txt"><b>${ttl}</b><span>${sub}</span></div></div>`).join('');
+  $('unvimBox').innerHTML=t.unvim;
+  fillSelects();drawMap();loadListings();renderMy();renderBrowse();
+}
+function toggleLang(){LANG=LANG==='ar'?'en':'ar';localStorage.setItem('mg_lang',LANG);applyLang();}
+
+function fillSelects(){
+  ['fromPort','toPort','qFrom','qTo'].forEach(id=>{
+    const sel=$(id);if(!sel)return;const prev=sel.value;sel.innerHTML='';
+    PORTS.forEach((p,i)=>sel.add(new Option(LANG==='ar'?p.ar:p.en,i)));
+    sel.value=prev!==''?prev:(id==='fromPort'||id==='qFrom'?0:1);
+  });
+  $('fromPort').onchange=$('toPort').onchange=()=>{$('qFrom').value=$('fromPort').value;$('qTo').value=$('toPort').value;drawMap();};
+}
+function drawMap(){
+  const a=PORTS[+$('fromPort').value],b=PORTS[+$('toPort').value],W=500,H=190;
+  const lonMin=-20,lonMax=130,latMin=-40,latMax=65;
+  const px=lon=>((lon-lonMin)/(lonMax-lonMin))*W,py=lat=>((latMax-lat)/(latMax-latMin))*H;
+  let s=`<rect width="${W}" height="${H}" fill="#0D2B40"/>`;
+  for(let x=0;x<=W;x+=40)s+=`<line x1="${x}" y1="0" x2="${x}" y2="${H}" stroke="#1A415A"/>`;
+  for(let y=0;y<=H;y+=30)s+=`<line x1="0" y1="${y}" x2="${W}" y2="${y}" stroke="#1A415A"/>`;
+  PORTS.forEach(p=>{const x=px(p.lon),y=py(p.lat);if(x>5&&x<W-5&&y>5&&y<H-5)s+=`<circle cx="${x}" cy="${y}" r="2.2" fill="#6E97B3"/>`});
+  const x1=px(a.lon),y1=py(a.lat),x2=px(b.lon),y2=py(b.lat);
+  s+=`<line x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}" stroke="#F26B1D" stroke-width="2.2" stroke-dasharray="5 4"/>`;
+  s+=`<g transform="translate(${(x1+x2)/2},${(y1+y2)/2})"><circle r="9" fill="#fff" stroke="#F26B1D" stroke-width="3"/><circle r="3.2" fill="#F26B1D"/></g>`;
+  s+=`<circle cx="${x1}" cy="${y1}" r="4" fill="#fff" stroke="#F26B1D" stroke-width="2"/><circle cx="${x2}" cy="${y2}" r="4" fill="#fff" stroke="#F26B1D" stroke-width="2"/>`;
+  $('map').innerHTML=s;
+  const km=Math.round(haversineKm(a,b));
+  $('distVal').textContent=km.toLocaleString()+' '+T[LANG].km;
+  const hit=['SAL','HOD'].includes(a.c)||['SAL','HOD'].includes(b.c);
+  $('unvimBox').style.display=hit?'block':'none';
+}
+function openTab(name,btn){
+  document.querySelectorAll('section.page').forEach(p=>p.classList.remove('active'));
+  $('page-'+name).classList.add('active');
+  document.querySelectorAll('.tabbar button').forEach(b=>b.classList.remove('active'));
+  if(btn)btn.classList.add('active');else document.querySelector(`.tabbar button[data-tab="${name}"]`)?.classList.add('active');
+  window.scrollTo({top:0,behavior:'smooth'});
+}
+function openMarketView(name,btn){
+  document.querySelectorAll('.m-view').forEach(v=>v.classList.remove('active'));
+  $('mv-'+name).classList.add('active');
+  document.querySelectorAll('.m-tab').forEach(b=>b.classList.remove('active'));
+  if(btn)btn.classList.add('active');else document.querySelector(`.m-tab[data-mv="${name}"]`)?.classList.add('active');
+  if(name==='my')renderMy();
+}
+function waOpen(msg){window.open(`https://wa.me/${CONFIG.whatsapp}`+(msg?'?text='+encodeURIComponent(msg):''),'_blank');}
+
+function submitQuote(){
+  const a=PORTS[+$('qFrom').value],b=PORTS[+$('qTo').value],L=LANG,km=Math.round(haversineKm(a,b));
+  let msg=L==='ar'?`📋 *طلب عرض سعر — مرسى جلوبال*\n\nمن: ${a.ar}\nإلى: ${b.ar}\nالمسافة التقريبية: ${km} كم\n`:`📋 *Quote Request — Mersa Global*\n\nFrom: ${a.en}\nTo: ${b.en}\nApprox. distance: ${km} km\n`;
+  msg+=L==='ar'?`نوع الشحن: ${$('qCargo').value}\nIncoterm: ${$('qInco').value}\nالعدد: ${$('qQty').value||'1'}\n`:`Cargo: ${$('qCargo').value}\nIncoterm: ${$('qInco').value}\nQuantity: ${$('qQty').value||'1'}\n`;
+  if($('qCont').value.trim())msg+=(L==='ar'?`استعلام حاوية: ${$('qCont').value.trim().toUpperCase()}\n`:`Container: ${$('qCont').value.trim().toUpperCase()}\n`);
+  if($('qDesc').value.trim())msg+=(L==='ar'?`الوصف: ${$('qDesc').value.trim()}\n`:`Description: ${$('qDesc').value.trim()}\n`);
+  if($('qName').value.trim())msg+=(L==='ar'?`الاسم: ${$('qName').value.trim()}\n`:`Name: ${$('qName').value.trim()}\n`);
+  if($('qPhone').value.trim())msg+=(L==='ar'?`الهاتف: ${$('qPhone').value.trim()}\n`:`Phone: ${$('qPhone').value.trim()}\n`);
+  msg+=L==='ar'?'\nيرجى تزويدي بعرض السعر والتوافر. شكرًا.':'\nPlease send me a quotation and availability. Thank you.';
+  waOpen(msg);
+}
+const LV={A:10,B:12,C:13,D:14,E:15,F:16,G:17,H:18,I:19,J:20,K:21,L:23,M:24,N:25,O:26,P:27,Q:28,R:29,S:30,T:31,U:32,V:34,W:35,X:36,Y:37,Z:38};
+function normC(raw){return raw.toUpperCase().replace(/[^A-Z0-9]/g,'');}
+function validateC(raw){
+  const c=normC(raw);if(!/^[A-Z]{4}\d{7}$/.test(c))return{ok:false,code:c};
+  let sum=0;for(let i=0;i<10;i++){const v=i<4?LV[c[i]]:+c[i];sum+=v*(2**i);}
+  const rem=sum%11,exp=rem===10?0:rem;return{ok:+c[10]===exp,code:c};
+}
+function onTrackInput(val){
+  const box=$('trackMsg'),c=normC(val);if(c.length<11){box.innerHTML='';return;}
+  const r=validateC(val);
+  box.innerHTML=r.ok?`<div class="badge ok">✅ ${T[LANG].trackOk}</div>`:`<div class="badge err">❌ ${T[LANG].trackErr}</div>`;
+}
+function submitTrack(){
+  const r=validateC($('trackInput').value),box=$('trackMsg');
+  if(!r.ok){box.innerHTML=`<div class="badge err">❌ ${T[LANG].trackErr}</div>`;return;}
+  box.innerHTML=`<div class="badge ok">✅ ${T[LANG].trackOk}</div>`;
+  const msg=LANG==='ar'?`📦 *استعلام عن حاوية — مرسى جلوبال*\n\nرقم الحاوية: ${r.code}\n\nيرجى تزويدي بحالة الشحنة الحالية.`:`📦 *Container Enquiry — Mersa Global*\n\nContainer No: ${r.code}\n\nPlease provide current shipment status.`;
+  setTimeout(()=>waOpen(msg),200);
+}
+function saveMy(item){const arr=JSON.parse(localStorage.getItem('mg_my')||'[]');arr.unshift(item);if(arr.length>30)arr.length=30;localStorage.setItem('mg_my',JSON.stringify(arr));renderMy();}
+function submitCargo(){
+  const from=$('cFrom').value.trim(),to=$('cTo').value.trim(),cargo=$('cCargo').value.trim(),weight=$('cWeight').value.trim();
+  const date=$('cDate').value,company=$('cCompany').value.trim(),phone=$('cPhone').value.trim();
+  if(!from||!to||!company||!phone){alert(LANG==='ar'?'يرجى ملء: من، إلى، الاسم، الهاتف':'Please fill: from, to, name, phone');return;}
+  const msg=LANG==='ar'?`📦 *طلب شحن جديد — مرسى جلوبال*\n\nمن: ${from}\nإلى: ${to}\nنوع البضاعة: ${cargo||'—'}\nالوزن: ${weight||'—'}\nجاهزة في: ${date||'—'}\n\nالاسم: ${company}\nواتساب: ${phone}`:`📦 *New cargo request — Mersa Global*\n\n${from} → ${to}\nCargo: ${cargo||'—'}\nWeight: ${weight||'—'}\nReady: ${date||'—'}\n${company} / ${phone}`;
+  saveMy({kind:'cargo',from,to,cargo,weight,date,company,phone,ts:Date.now()});waOpen(msg);
+}
+function submitVessel(){
+  const name=$('vName').value.trim(),from=$('vFrom').value.trim(),to=$('vTo').value.trim(),cap=$('vCap').value.trim(),date=$('vDate').value,phone=$('vPhone').value.trim();
+  if(!name||!from||!to||!phone){alert(LANG==='ar'?'يرجى ملء: الاسم، من، إلى، الهاتف':'Please fill: name, from, to, phone');return;}
+  const msg=LANG==='ar'?`🚢 *عرض مساحة سفينة — مرسى جلوبال*\n\nالسفينة/الشركة: ${name}\nمن: ${from}\nإلى: ${to}\nالمساحة: ${cap||'—'}\nالإبحار القادم: ${date||'—'}\nواتساب: ${phone}`:`🚢 *Vessel space — Mersa Global*\n\n${name}\n${from} → ${to}\n${cap||'—'}\n${date||'—'}\n${phone}`;
+  saveMy({kind:'vessel',name,from,to,cap,date,phone,ts:Date.now()});waOpen(msg);
+}
+function submitTruck(){
+  const name=$('tName').value.trim(),type=$('tType').value.trim(),from=$('tFrom').value.trim(),to=$('tTo').value.trim(),date=$('tDate').value,phone=$('tPhone').value.trim();
+  if(!name||!from||!to||!phone){alert(LANG==='ar'?'يرجى ملء: الاسم، من، إلى، الهاتف':'Please fill: name, from, to, phone');return;}
+  const msg=LANG==='ar'?`🚛 *عرض شاحنة — مرسى جلوبال*\n\n${name}\n${type||'—'}\nمن: ${from}\nإلى: ${to}\nمتاحة في: ${date||'—'}\nواتساب: ${phone}`:`🚛 *Truck offer — Mersa Global*\n\n${name}\n${type||'—'}\n${from} → ${to}\n${date||'—'}\n${phone}`;
+  saveMy({kind:'truck',name,type,from,to,date,phone,ts:Date.now()});waOpen(msg);
+}
+function renderMy(){
+  const arr=JSON.parse(localStorage.getItem('mg_my')||'[]'),list=$('myList'),empty=$('myEmpty'),t=T[LANG];
+  if(!arr.length){list.innerHTML='';empty.style.display='block';return;}
+  empty.style.display='none';
+  list.innerHTML=arr.map((it,idx)=>{
+    const badge=it.kind==='cargo'?t.badgeCargo:it.kind==='vessel'?t.badgeVessel:t.badgeTruck;
+    const title=it.kind==='cargo'?`${it.from} → ${it.to}`:`${it.name} — ${it.from} → ${it.to}`;
+    const fnR='m_r'+idx,fnD='m_d'+idx;
+    window[fnR]=()=>{const a=JSON.parse(localStorage.getItem('mg_my')||'[]');const x=a[idx];if(!x)return;waOpen(LANG==='ar'?`مرسى جلوبال — ${badge}\n${title}\n${x.phone||''}`:`Mersa Global — ${badge}\n${title}\n${x.phone||''}`);};
+    window[fnD]=()=>{if(!confirm(LANG==='ar'?'حذف العنصر؟':'Delete item?'))return;const a=JSON.parse(localStorage.getItem('mg_my')||'[]');a.splice(idx,1);localStorage.setItem('mg_my',JSON.stringify(a));renderMy();};
+    return `<div class="listing"><div class="listing-head"><b class="listing-title">${badge}</b><span class="listing-badge">${title}</span></div>
+      <div class="listing-meta">📱 <b>${it.phone||'—'}</b></div>
+      <div style="display:flex;gap:8px;margin-top:8px">
+        <button class="navy-btn" style="margin-top:0;padding:8px;font-size:12px;flex:1" onclick="window.${fnR}()">↻ ${t.resend}</button>
+        <button class="ghost-btn" style="margin-top:0;padding:8px;font-size:12px;flex:1;color:var(--err);border-color:var(--err)" onclick="window.${fnD}()">🗑 ${t.delete}</button>
+      </div></div>`;
+  }).join('');
+}
+const FALLBACK={cargo:[{from:'جيبوتي',to:'الصليف',cargo:'مواد غذائية',weight:'20 طن',date:'2026-12-25',company:'شركة الأمين',phone:''}],vessel:[{name:'MV Djibouti Star',from:'جيبوتي',to:'الصليف',cap:'10 × 20 قدم',date:'2026-12-22',phone:''}],truck:[{name:'فهد للنقل',type:'دينا 10 طن',from:'صنعاء',to:'الحديدة',date:'2026-12-20',phone:''}]};
+async function loadListings(){
+  let data=FALLBACK;
+  try{const res=await fetch('listings.json?t='+Date.now(),{cache:'no-store'});if(res.ok){const j=await res.json();data={cargo:j.cargo||[],vessel:j.vessel||[],truck:j.truck||[]};}}catch(e){}
+  LISTINGS=data;$('sCargo').textContent=data.cargo.length;$('sVessel').textContent=data.vessel.length;$('sTruck').textContent=data.truck.length;renderBrowse();
+}
+function renderBrowse(){
+  const t=T[LANG];const items=[...LISTINGS.cargo.map(x=>({...x,_k:'cargo'})),...LISTINGS.vessel.map(x=>({...x,_k:'vessel'})),...LISTINGS.truck.map(x=>({...x,_k:'truck'}))];
+  const list=$('br
